@@ -1,0 +1,63 @@
+body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: Arial, sans-serif;
+}
+
+.todo-container {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  max-width: 600px;
+  margin: 50px auto;
+}
+
+.input-controls {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#prioritySelect {
+  padding: 8px;
+  border-radius: 5px;
+}
+
+button {
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.filter-section, .controls-section {
+  margin-top: 20px;
+}
+
+.filter-btn.active {
+  border: 2px solid #667eea;
+  background: #f0f0f0;
+}
+
+.empty-state {
+  text-align: center;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+.task-priority {
+  width: 8px;
+  height: 40px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.priority-high { background: red; }
+.priority-medium { background: yellow; }
+.priority-low { background: green; }
+
+@media (max-width: 768px) {
+  .input-controls { flex-direction: column; }
+}
